@@ -1,0 +1,21 @@
+*.csv
+Data/raw/
+Data/processed/
+Notebooks/catboost_info
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
