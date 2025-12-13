@@ -33,7 +33,7 @@ class LoanPredictor:
         try:
             with open(path, 'rb') as f:
                 model = pickle.load(f)
-            print(f"✓ Model loaded from {path}")
+            print(f"Model loaded from {path}")
             return model
         except Exception as e:
             raise Exception(f"Failed to load model from {path}: {str(e)}")
@@ -43,7 +43,7 @@ class LoanPredictor:
         try:
             with open(path, 'rb') as f:
                 scaler = pickle.load(f)
-            print(f"✓ Scaler loaded from {path}")
+            print(f"Scaler loaded from {path}")
             return scaler
         except Exception as e:
             raise Exception(f"Failed to load scaler from {path}: {str(e)}")
@@ -131,7 +131,6 @@ if __name__ == "__main__":
     predictor = LoanPredictor(model_path, scaler_path)
 
     print(predictor.get_model_info())
-
 
     input_data = {
         'annual_income': 593994,
