@@ -316,8 +316,8 @@ cd LoanPaybackPrediction
 
 **2. Explore the notebooks:**
 ```bash
-jupyter notebook 02_Notebooks/01_EDA.ipynb
-jupyter notebook 02_Notebooks/02_Modeling.ipynb
+jupyter notebook Notebooks/EDA.ipynb
+jupyter notebook Notebooks/Modeling.ipynb
 ```
 
 **3. Run the API:**
