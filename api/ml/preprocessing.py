@@ -11,7 +11,7 @@ class LoanPreprocessor:
     """Handles all feature engineering for loan prediction - matches training exactly"""
 
     def __init__(self):
-        # Exact column order from training (excluding 'id' and target)
+        # Exact column order from training 
         self.expected_columns = [
             'id', 'annual_income', 'credit_score', 'loan_amount', 'interest_rate',
             'credit_debt_interaction', 'financial_health_score', 'risk_score',
@@ -216,7 +216,3 @@ class LoanPreprocessor:
                 result_df[col] = 0  # Missing columns get 0
 
         return result_df
-
-    # def fit_feature_names(self, feature_names: list):
-    #     """Set expected feature names from training"""
-    #     self.feature_names = feature_names
